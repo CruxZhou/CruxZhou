@@ -23,9 +23,8 @@ My research focuses on AI infrastructure, reinforcement learning for communicati
 
 **SGLive · System Audio** — Set and verify Windows volume and mute through Core Audio, with support for absolute levels and relative adjustments. [![PR #6122 · Open](assets/pr-badges/sgl-project/sglang-omni-6122.svg)](https://github.com/sgl-project/sglang-omni/pull/6122)
 
-**SGLive · Desktop Automation** — Windows window reuse and taskbar interaction reliability. [![PR #6040 · Merged](assets/pr-badges/sgl-project/sglang-omni-6040.svg)](https://github.com/sgl-project/sglang-omni/pull/6040)
-
-**SGLive · Window Matching** — Find existing Windows app windows by executable or display name and verify taskbar targets before clicking. [![PR #6111 · Merged](assets/pr-badges/sgl-project/sglang-omni-6111.svg)](https://github.com/sgl-project/sglang-omni/pull/6111)
+**SGLive · Desktop Automation** — Match and reuse existing Windows app windows by executable or display name, and verify taskbar targets before clicking.<br>
+[![PR #6040 · Merged](assets/pr-badges/sgl-project/sglang-omni-6040.svg)](https://github.com/sgl-project/sglang-omni/pull/6040) [![PR #6111 · Merged](assets/pr-badges/sgl-project/sglang-omni-6111.svg)](https://github.com/sgl-project/sglang-omni/pull/6111)
 
 **SGLive · Dictation** — Dictation routing, context preservation, command recognition and text parsing fixes.<br>
 [![PR #5934 · Merged](assets/pr-badges/sgl-project/sglang-omni-5934.svg)](https://github.com/sgl-project/sglang-omni/pull/5934) [![PR #5920 · Merged](assets/pr-badges/sgl-project/sglang-omni-5920.svg)](https://github.com/sgl-project/sglang-omni/pull/5920) [![PR #5890 · Merged](assets/pr-badges/sgl-project/sglang-omni-5890.svg)](https://github.com/sgl-project/sglang-omni/pull/5890) [![PR #5888 · Merged](assets/pr-badges/sgl-project/sglang-omni-5888.svg)](https://github.com/sgl-project/sglang-omni/pull/5888) [![PR #5746 · Merged](assets/pr-badges/sgl-project/sglang-omni-5746.svg)](https://github.com/sgl-project/sglang-omni/pull/5746)
