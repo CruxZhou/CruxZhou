@@ -1,32 +1,30 @@
 
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080b11,100:241638&height=150&text=CRUXZHOU&fontSize=45&fontColor=e6edf3&fontAlignY=40&desc=OPEN%20SOURCE%20CONTRIBUTOR&descSize=15&descAlignY=70" />
-
-</div>
-
-## Hi, I'm Xingyu Zhou.
-
-<!-- Write your introduction here. -->
-
 ## Open Source Contributions
 
-### [Organization / Repository A](https://github.com/owner/repo)
+### [SGLang](https://github.com/sgl-project)
 
-- Describe your contribution here.
-- Merged PRs: [#123](PR_URL), [#456](PR_URL)
+- **Speculative Decoding** — MiMo parallel MTP boundary KV cache repair after draft rejection.
+  MiMo 并行 MTP 投机解码拒绝后的边界 KV Cache 修复。
+  [#55962](https://github.com/sgl-project/sglang/pull/55962) (Open)
 
-### [Organization / Repository B](https://github.com/owner/repo)
+- **SGLive · Desktop Automation** — Windows window reuse and taskbar interaction reliability.
+  Windows 窗口复用与任务栏交互可靠性改进。
+  [#6040](https://github.com/sgl-project/sglang-omni/pull/6040)
 
-- Describe your contribution here.
-- Merged PRs: [#789](PR_URL)
+- **SGLive · Dictation** — Dictation routing, context preservation, command recognition and text parsing fixes.
+  语音听写路由、上下文保持、指令识别及文本解析修复。
+  [#5934](https://github.com/sgl-project/sglang-omni/pull/5934),
+  [#5920](https://github.com/sgl-project/sglang-omni/pull/5920),
+  [#5890](https://github.com/sgl-project/sglang-omni/pull/5890),
+  [#5888](https://github.com/sgl-project/sglang-omni/pull/5888),
+  [#5746](https://github.com/sgl-project/sglang-omni/pull/5746)
 
----
+- **SGLive · Inference Metrics** — Correct zero-token accounting and compact SSE metrics.
+  零值 Token 统计及 SSE 指标修复。
+  [#5955](https://github.com/sgl-project/sglang-omni/pull/5955)
 
-<div align="center">
+### [InferMatrixLab / vLLM-RLT](https://github.com/InferMatrixLab/vllm-rlt)
 
-[![Merged PRs](https://img.shields.io/badge/MERGED_PRS-17121f?style=for-the-badge&logo=github&logoColor=a78bfa)](https://github.com/search?q=is%3Apr+author%3ACruxZhou+is%3Amerged&type=pullrequests)
-[![Open PRs](https://img.shields.io/badge/OPEN_PRS-17121f?style=for-the-badge&logo=github&logoColor=a78bfa)](https://github.com/search?q=is%3Apr+author%3ACruxZhou+is%3Aopen&type=pullrequests)
-[![All PRs](https://img.shields.io/badge/ALL_PRS-17121f?style=for-the-badge&logo=github&logoColor=a78bfa)](https://github.com/search?q=is%3Apr+author%3ACruxZhou&type=pullrequests)
-
-</div>
+- Fixed-depth SenseNova-Loop-9B text inference support on CUDA.
+  SenseNova-Loop-9B 固定深度 CUDA 文本推理适配。
+  [#285](https://github.com/InferMatrixLab/vllm-rlt/pull/285) (Open)
