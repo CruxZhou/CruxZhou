@@ -2,7 +2,9 @@
 
 ## Hi, I'm Xingyu Zhou.
 
-I am a second-year M.S. student at the University of Electronic Science and Technology of China (UESTC). My research focuses on AI infrastructure, reinforcement learning for communication systems, and AI agents. I am particularly interested in LLM inference systems, kernel development, RSI, and full-duplex inference, and actively contribute to open-source projects such as SGLang.
+I'm a second-year M.S. student at the **University of Electronic Science and Technology of China (UESTC)** and an open-source contributor to [SGLang](https://github.com/sgl-project).
+
+My research focuses on AI infrastructure, reinforcement learning for communication systems, and AI agents. I'm particularly interested in LLM inference systems, kernel development, RSI, and full-duplex inference.
 
 ## Open Source Contributions
 
@@ -13,23 +15,24 @@ I am a second-year M.S. student at the University of Electronic Science and Tech
 
 ### <a href="https://github.com/sgl-project"><img src="https://avatars.githubusercontent.com/u/147780389?v=4&amp;s=96" width="24" height="24" alt=""> SGLang</a>
 
-<div><strong><a href="https://github.com/sgl-project/sglang">sgl-project/sglang</a></strong></div>
+[`sgl-project/sglang`](https://github.com/sgl-project/sglang)
 
-- **Speculative Decoding** — MiMo parallel MTP boundary KV cache repair after draft rejection.<br>[![PR #55962 · Open](assets/pr-badges/sgl-project/sglang-55962.svg)](https://github.com/sgl-project/sglang/pull/55962)
+**Speculative Decoding** — MiMo parallel MTP boundary KV cache repair after draft rejection. [![PR #55962 · Open](assets/pr-badges/sgl-project/sglang-55962.svg)](https://github.com/sgl-project/sglang/pull/55962)
 
-<div><strong><a href="https://github.com/sgl-project/sglang-omni">sgl-project/sglang-omni</a></strong></div>
+[`sgl-project/sglang-omni`](https://github.com/sgl-project/sglang-omni)
 
-- **SGLive · Desktop Automation** — Windows window reuse and taskbar interaction reliability.<br>[![PR #6040 · Merged](assets/pr-badges/sgl-project/sglang-omni-6040.svg)](https://github.com/sgl-project/sglang-omni/pull/6040)
-- **SGLive · Dictation** — Dictation routing, context preservation, command recognition and text parsing fixes.<br>[![PR #5934 · Merged](assets/pr-badges/sgl-project/sglang-omni-5934.svg)](https://github.com/sgl-project/sglang-omni/pull/5934) [![PR #5920 · Merged](assets/pr-badges/sgl-project/sglang-omni-5920.svg)](https://github.com/sgl-project/sglang-omni/pull/5920) [![PR #5890 · Merged](assets/pr-badges/sgl-project/sglang-omni-5890.svg)](https://github.com/sgl-project/sglang-omni/pull/5890) [![PR #5888 · Merged](assets/pr-badges/sgl-project/sglang-omni-5888.svg)](https://github.com/sgl-project/sglang-omni/pull/5888) [![PR #5746 · Merged](assets/pr-badges/sgl-project/sglang-omni-5746.svg)](https://github.com/sgl-project/sglang-omni/pull/5746)
-- **SGLive · Inference Metrics** — Correct zero-token accounting and compact SSE metrics.<br>[![PR #5955 · Merged](assets/pr-badges/sgl-project/sglang-omni-5955.svg)](https://github.com/sgl-project/sglang-omni/pull/5955)
+**SGLive · Desktop Automation** — Windows window reuse and taskbar interaction reliability. [![PR #6040 · Merged](assets/pr-badges/sgl-project/sglang-omni-6040.svg)](https://github.com/sgl-project/sglang-omni/pull/6040)
 
----
+**SGLive · Dictation** — Dictation routing, context preservation, command recognition and text parsing fixes.<br>
+[![PR #5934 · Merged](assets/pr-badges/sgl-project/sglang-omni-5934.svg)](https://github.com/sgl-project/sglang-omni/pull/5934) [![PR #5920 · Merged](assets/pr-badges/sgl-project/sglang-omni-5920.svg)](https://github.com/sgl-project/sglang-omni/pull/5920) [![PR #5890 · Merged](assets/pr-badges/sgl-project/sglang-omni-5890.svg)](https://github.com/sgl-project/sglang-omni/pull/5890) [![PR #5888 · Merged](assets/pr-badges/sgl-project/sglang-omni-5888.svg)](https://github.com/sgl-project/sglang-omni/pull/5888) [![PR #5746 · Merged](assets/pr-badges/sgl-project/sglang-omni-5746.svg)](https://github.com/sgl-project/sglang-omni/pull/5746)
+
+**SGLive · Inference Metrics** — Correct zero-token accounting and compact SSE metrics. [![PR #5955 · Merged](assets/pr-badges/sgl-project/sglang-omni-5955.svg)](https://github.com/sgl-project/sglang-omni/pull/5955)
 
 ### <a href="https://github.com/InferMatrixLab"><img src="https://avatars.githubusercontent.com/u/343309625?v=4&amp;s=96" width="24" height="24" alt=""> InferMatrixLab</a>
 
-<div><strong><a href="https://github.com/InferMatrixLab/vllm-rlt">InferMatrixLab/vllm-rlt</a></strong></div>
+[`InferMatrixLab/vllm-rlt`](https://github.com/InferMatrixLab/vllm-rlt)
 
-- **SenseNova-Loop-9B** — Fixed-depth text inference support on CUDA.<br>[![PR #285 · Open](assets/pr-badges/infermatrixlab/vllm-rlt-285.svg)](https://github.com/InferMatrixLab/vllm-rlt/pull/285)
+**SenseNova-Loop-9B** — Fixed-depth text inference support on CUDA. [![PR #285 · Open](assets/pr-badges/infermatrixlab/vllm-rlt-285.svg)](https://github.com/InferMatrixLab/vllm-rlt/pull/285)
 
 </td>
 </tr>

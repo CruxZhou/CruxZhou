@@ -17,9 +17,9 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 API = "https://api.github.com"
 SEARCH = "https://github.com/search"
 STATUS_STYLES = {
-    "merged": ("Merged", "#8250df"),
-    "open": ("Open", "#1a7f37"),
-    "closed": ("Closed", "#cf222e"),
+    "merged": ("Merged", "#6846a3"),
+    "open": ("Open", "#286447"),
+    "closed": ("Closed", "#a33f4d"),
 }
 CHART_STATUSES = ("merged", "open")
 PR_LINK = re.compile(
@@ -132,15 +132,15 @@ def update_readme(
 
 
 def render_badge(number: int, status: str, color: str) -> str:
-    number_width = 16 + 7 * len(str(number))
-    status_width = 14 + 6 * len(status)
+    number_width = 22 + 7 * len(str(number))
+    status_width = 22 + 6 * len(status)
     width = number_width + status_width
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="22" viewBox="0 0 {width} 22" role="img" aria-label="PR #{number} · {status}">
   <rect x=".5" y=".5" width="{width - 1}" height="21" rx="5" fill="#f6f8fa" stroke="#d8dee4"/>
-  <path d="M{number_width} 0H{width - 5}Q{width} 0 {width} 5V17Q{width} 22 {width - 5} 22H{number_width}Z" fill="{color}"/>
+  <path d="M{number_width} 0H{width - 5}Q{width} 0 {width} 5V17Q{width} 22 {width - 5} 22H{number_width}Z" fill="{color}" fill-opacity=".11"/>
   <g font-family="system-ui, sans-serif" font-size="12" font-weight="600" text-anchor="middle">
     <text x="{number_width / 2}" y="15" fill="#24292f">#{number}</text>
-    <text x="{number_width + status_width / 2}" y="15" fill="#fff">{status}</text>
+    <text x="{number_width + status_width / 2}" y="15" fill="{color}">{status}</text>
   </g>
 </svg>
 """
@@ -148,24 +148,23 @@ def render_badge(number: int, status: str, color: str) -> str:
 
 def render_bar(label: str, count: int, peak: int, color: str) -> str:
     step = max(1, math.ceil((peak + 1) / 4))
-    height = 132 * count / (4 * step)
-    top = 176 - height
-    radius = min(6, height / 2)
+    height = 76 * count / (4 * step)
+    top = 108 - height
+    radius = min(4, height / 2)
     bar = (
-        f'<path fill="{color}" d="M122 176V{top + radius:.2f}Q122 {top:.2f} '
-        f'{122 + radius:.2f} {top:.2f}H{218 - radius:.2f}Q218 {top:.2f} '
-        f'218 {top + radius:.2f}V176Z"/>'
+        f'<path fill="{color}" fill-opacity=".65" d="M144 108V{top + radius:.2f}Q144 {top:.2f} '
+        f'{144 + radius:.2f} {top:.2f}H{196 - radius:.2f}Q196 {top:.2f} '
+        f'196 {top + radius:.2f}V108Z"/>'
         if count else ""
     )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="340" height="232" viewBox="0 0 340 232" role="img" aria-label="{label}: {count}">
-  <rect width="340" height="232" fill="#fff"/>
-  <path d="M0 44H340M0 77H340M0 110H340M0 143H340" stroke="#eaeef2"/>
-  <path d="M0 176H340" stroke="#d8dee4"/>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="340" height="152" viewBox="0 0 340 152" role="img" aria-label="{label}: {count}">
+  <rect width="340" height="152" fill="#fff"/>
+  <path d="M0 32H340M0 70H340" stroke="#eaeef2"/>
+  <path d="M0 108H340" stroke="#d8dee4"/>
   {bar}
-  <rect x="110" y="193" width="120" height="33" rx="16.5" fill="{color}" fill-opacity=".08"/>
   <g font-family="system-ui, sans-serif" text-anchor="middle">
-    <text x="170" y="{top - 10:.2f}" font-size="30" font-weight="650" fill="#1f2328">{count:,}</text>
-    <text x="170" y="218" font-size="24" font-weight="600" fill="{color}">{label}</text>
+    <text x="170" y="{top - 8:.2f}" font-size="24" font-weight="550" fill="#374151">{count:,}</text>
+    <text x="170" y="136" font-size="22" font-weight="500" fill="#4b5563">{label}</text>
   </g>
 </svg>
 """

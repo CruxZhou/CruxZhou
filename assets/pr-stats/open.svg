@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="232" viewBox="0 0 340 232" role="img" aria-label="Open: 3">
-  <rect width="340" height="232" fill="#fff"/>
-  <path d="M0 44H340M0 77H340M0 110H340M0 143H340" stroke="#eaeef2"/>
-  <path d="M0 176H340" stroke="#d8dee4"/>
-  <path fill="#1a7f37" d="M122 176V149.00Q122 143.00 128.00 143.00H212.00Q218 143.00 218 149.00V176Z"/>
-  <rect x="110" y="193" width="120" height="33" rx="16.5" fill="#1a7f37" fill-opacity=".08"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="152" viewBox="0 0 340 152" role="img" aria-label="Open: 3">
+  <rect width="340" height="152" fill="#fff"/>
+  <path d="M0 32H340M0 70H340" stroke="#eaeef2"/>
+  <path d="M0 108H340" stroke="#d8dee4"/>
+  <path fill="#286447" fill-opacity=".65" d="M144 108V93.00Q144 89.00 148.00 89.00H192.00Q196 89.00 196 93.00V108Z"/>
   <g font-family="system-ui, sans-serif" text-anchor="middle">
-    <text x="170" y="133.00" font-size="30" font-weight="650" fill="#1f2328">3</text>
-    <text x="170" y="218" font-size="24" font-weight="600" fill="#1a7f37">Open</text>
+    <text x="170" y="81.00" font-size="24" font-weight="550" fill="#374151">3</text>
+    <text x="170" y="136" font-size="22" font-weight="500" fill="#4b5563">Open</text>
   </g>
 </svg>

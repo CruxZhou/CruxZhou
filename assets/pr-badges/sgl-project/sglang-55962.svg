@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="89" height="22" viewBox="0 0 89 22" role="img" aria-label="PR #55962 · Open">
-  <rect x=".5" y=".5" width="88" height="21" rx="5" fill="#f6f8fa" stroke="#d8dee4"/>
-  <path d="M51 0H84Q89 0 89 5V17Q89 22 84 22H51Z" fill="#1a7f37"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="22" viewBox="0 0 103 22" role="img" aria-label="PR #55962 · Open">
+  <rect x=".5" y=".5" width="102" height="21" rx="5" fill="#f6f8fa" stroke="#d8dee4"/>
+  <path d="M57 0H98Q103 0 103 5V17Q103 22 98 22H57Z" fill="#286447" fill-opacity=".11"/>
   <g font-family="system-ui, sans-serif" font-size="12" font-weight="600" text-anchor="middle">
-    <text x="25.5" y="15" fill="#24292f">#55962</text>
-    <text x="70.0" y="15" fill="#fff">Open</text>
+    <text x="28.5" y="15" fill="#24292f">#55962</text>
+    <text x="80.0" y="15" fill="#286447">Open</text>
   </g>
 </svg>
