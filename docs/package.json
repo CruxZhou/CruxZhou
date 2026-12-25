@@ -1,0 +1,7 @@
+{
+  "name": "cruxzhou-pr-dashboard",
+  "private": true,
+  "dependencies": {
+    "echarts": "6.1.0"
+  }
+}

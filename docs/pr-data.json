@@ -1,0 +1,77 @@
+{
+  "author": "CruxZhou",
+  "pullRequests": [
+    {
+      "repository": "forthespada/InterviewGuide",
+      "number": 175,
+      "created": "2026-05-11",
+      "status": "closed"
+    },
+    {
+      "repository": "GeeeekExplorer/nano-vllm",
+      "number": 198,
+      "created": "2026-04-09",
+      "status": "open"
+    },
+    {
+      "repository": "InferMatrixLab/vllm-rlt",
+      "number": 285,
+      "created": "2026-12-17",
+      "status": "open"
+    },
+    {
+      "repository": "sgl-project/sglang",
+      "number": 55962,
+      "created": "2026-12-07",
+      "status": "open"
+    },
+    {
+      "repository": "sgl-project/sglang-omni",
+      "number": 5746,
+      "created": "2026-12-23",
+      "status": "merged"
+    },
+    {
+      "repository": "sgl-project/sglang-omni",
+      "number": 5888,
+      "created": "2026-12-24",
+      "status": "merged"
+    },
+    {
+      "repository": "sgl-project/sglang-omni",
+      "number": 5890,
+      "created": "2026-12-24",
+      "status": "merged"
+    },
+    {
+      "repository": "sgl-project/sglang-omni",
+      "number": 5920,
+      "created": "2026-12-24",
+      "status": "merged"
+    },
+    {
+      "repository": "sgl-project/sglang-omni",
+      "number": 5934,
+      "created": "2026-12-24",
+      "status": "merged"
+    },
+    {
+      "repository": "sgl-project/sglang-omni",
+      "number": 5955,
+      "created": "2026-12-24",
+      "status": "merged"
+    },
+    {
+      "repository": "sgl-project/sglang-omni",
+      "number": 6040,
+      "created": "2026-12-25",
+      "status": "merged"
+    },
+    {
+      "repository": "sgl-project/sglang-omni",
+      "number": 6111,
+      "created": "2026-12-25",
+      "status": "merged"
+    }
+  ]
+}

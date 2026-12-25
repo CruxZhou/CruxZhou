@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Public GitHub pull requests by CruxZhou.">
+  <title>PR Dashboard · CruxZhou</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./echarts.min.js"></script>
+  <script defer src="./dashboard.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="https://github.com/CruxZhou">← GitHub profile</a>
+      <h1>Pull Request Dashboard</h1>
+      <p>Public pull requests by CruxZhou. Dates refer to when a PR was opened (UTC).</p>
+    </header>
+
+    <form class="card" id="filters">
+      <fieldset id="filter-fields" disabled>
+        <legend>Filter pull requests</legend>
+        <div class="filter-grid">
+          <label>Organization or owner
+            <select id="owner"><option value="">All owners</option></select>
+          </label>
+          <label>Repository
+            <select id="repository"><option value="">All repositories</option></select>
+          </label>
+          <label>Status
+            <select id="status"><option value="">All statuses</option></select>
+          </label>
+          <label>Opened from <input id="start-date" type="date"></label>
+          <label>Opened through <input id="end-date" type="date"></label>
+        </div>
+      </fieldset>
+    </form>
+
+    <section class="card results" aria-labelledby="results-title">
+      <h2 id="results-title">PRs by status</h2>
+      <p id="result-message" role="status">Loading public pull requests…</p>
+      <div id="chart" role="img" hidden></div>
+      <ul id="search-links" aria-label="View matching PRs on GitHub" hidden></ul>
+      <p class="note">Closed PRs are PRs that were closed without merging.</p>
+      <noscript><p>This dashboard requires JavaScript.</p></noscript>
+    </section>
+  </main>
+</body>
+</html>

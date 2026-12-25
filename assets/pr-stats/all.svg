@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="56" viewBox="0 0 680 56" role="img" aria-label="All PRs: 12">
+  <rect x="0.5" y="0.5" width="679" height="55" rx="8" fill="#fff" stroke="#d8dee4"/>
+  <g font-family="system-ui, sans-serif" font-size="29" font-weight="600" fill="#1f2328">
+    <text x="20" y="38">All PRs</text>
+    <text x="660" y="38" text-anchor="end">12</text>
+  </g>
+  <rect x="235" y="22" width="350" height="12" rx="6" fill="#eaeef2"/>
+  <rect x="235" y="22" width="350.00" height="12" rx="6" fill="#475569"/>
+</svg>

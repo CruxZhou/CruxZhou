@@ -1,8 +1,4 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:312e81,50:6d28d9,100:c026d3&height=150&text=CRUXZHOU&fontSize=45&fontColor=e6edf3&fontAlignY=40&desc=PERSONAL%20PAGE&descSize=15&descAlignY=70" />
-
-</div>
+<img src="assets/profile-header.svg" alt="CruxZhou — Personal Page" width="680" />
 
 ## Hi, I'm Xingyu Zhou.
 
@@ -11,64 +7,47 @@ I am a second-year M.S. student at the University of Electronic Science and Tech
 ## Open Source Contributions
 
 <table>
-<thead>
-<tr>
-<th align="left" scope="col"><a href="https://github.com/sgl-project"><img src="https://avatars.githubusercontent.com/u/147780389?v=4&amp;s=96" width="24" height="24" alt="" valign="middle"> SGLang</a></th>
-</tr>
-</thead>
 <tbody>
 <tr>
-<td>
+<td width="674">
+
+### <a href="https://github.com/sgl-project"><img src="https://avatars.githubusercontent.com/u/147780389?v=4&amp;s=96" width="24" height="24" alt=""> SGLang</a>
 
 <div><strong><a href="https://github.com/sgl-project/sglang">sgl-project/sglang</a></strong></div>
 
-- **Speculative Decoding** — MiMo parallel MTP boundary KV cache repair after draft rejection. [![PR #55962 · Open](https://img.shields.io/badge/PR%20%2355962-Open-1f883d?style=flat-square&labelColor=17121f)](https://github.com/sgl-project/sglang/pull/55962)
-
-</td>
-</tr>
-<tr>
-<td>
+- **Speculative Decoding** — MiMo parallel MTP boundary KV cache repair after draft rejection. [PR #55962 · Open](https://github.com/sgl-project/sglang/pull/55962)
 
 <div><strong><a href="https://github.com/sgl-project/sglang-omni">sgl-project/sglang-omni</a></strong></div>
 
-- **SGLive · Desktop Automation** — Windows window reuse and taskbar interaction reliability. [![PR #6040 · Merged](https://img.shields.io/badge/PR%20%236040-Merged-7c3aed?style=flat-square&labelColor=17121f)](https://github.com/sgl-project/sglang-omni/pull/6040)
-- **SGLive · Dictation** — Dictation routing, context preservation, command recognition and text parsing fixes. [![PR #5934 · Merged](https://img.shields.io/badge/PR%20%235934-Merged-7c3aed?style=flat-square&labelColor=17121f)](https://github.com/sgl-project/sglang-omni/pull/5934) [![PR #5920 · Merged](https://img.shields.io/badge/PR%20%235920-Merged-7c3aed?style=flat-square&labelColor=17121f)](https://github.com/sgl-project/sglang-omni/pull/5920) [![PR #5890 · Merged](https://img.shields.io/badge/PR%20%235890-Merged-7c3aed?style=flat-square&labelColor=17121f)](https://github.com/sgl-project/sglang-omni/pull/5890) [![PR #5888 · Merged](https://img.shields.io/badge/PR%20%235888-Merged-7c3aed?style=flat-square&labelColor=17121f)](https://github.com/sgl-project/sglang-omni/pull/5888) [![PR #5746 · Merged](https://img.shields.io/badge/PR%20%235746-Merged-7c3aed?style=flat-square&labelColor=17121f)](https://github.com/sgl-project/sglang-omni/pull/5746)
-- **SGLive · Inference Metrics** — Correct zero-token accounting and compact SSE metrics. [![PR #5955 · Merged](https://img.shields.io/badge/PR%20%235955-Merged-7c3aed?style=flat-square&labelColor=17121f)](https://github.com/sgl-project/sglang-omni/pull/5955)
-
-</td>
-</tr>
-</tbody>
-</table>
-
-<table>
-<thead>
-<tr>
-<th align="left" scope="col"><a href="https://github.com/InferMatrixLab"><img src="https://avatars.githubusercontent.com/u/343309625?v=4&amp;s=96" width="24" height="24" alt="" valign="middle"> InferMatrixLab</a></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-
-<div><strong><a href="https://github.com/InferMatrixLab/vllm-rlt">InferMatrixLab/vllm-rlt</a></strong></div>
-
-- **SenseNova-Loop-9B** — Fixed-depth text inference support on CUDA. [![PR #285 · Open](https://img.shields.io/badge/PR%20%23285-Open-1f883d?style=flat-square&labelColor=17121f)](https://github.com/InferMatrixLab/vllm-rlt/pull/285)
-
-</td>
-</tr>
-</tbody>
-</table>
+- **SGLive · Desktop Automation** — Windows window reuse and taskbar interaction reliability. [PR #6040 · Merged](https://github.com/sgl-project/sglang-omni/pull/6040)
+- **SGLive · Dictation** — Dictation routing, context preservation, command recognition and text parsing fixes. [PR #5934 · Merged](https://github.com/sgl-project/sglang-omni/pull/5934) [PR #5920 · Merged](https://github.com/sgl-project/sglang-omni/pull/5920) [PR #5890 · Merged](https://github.com/sgl-project/sglang-omni/pull/5890) [PR #5888 · Merged](https://github.com/sgl-project/sglang-omni/pull/5888) [PR #5746 · Merged](https://github.com/sgl-project/sglang-omni/pull/5746)
+- **SGLive · Inference Metrics** — Correct zero-token accounting and compact SSE metrics. [PR #5955 · Merged](https://github.com/sgl-project/sglang-omni/pull/5955)
 
 ---
 
-<div align="center">
+### <a href="https://github.com/InferMatrixLab"><img src="https://avatars.githubusercontent.com/u/343309625?v=4&amp;s=96" width="24" height="24" alt=""> InferMatrixLab</a>
 
-<img width="680" src="assets/pr-stats.png" alt="GitHub pull request statistics" />
+<div><strong><a href="https://github.com/InferMatrixLab/vllm-rlt">InferMatrixLab/vllm-rlt</a></strong></div>
 
-[![Merged PRs](https://img.shields.io/github/issues-search?query=is%3Apr%20author%3ACruxZhou%20is%3Amerged&label=MERGED%20PRS&style=for-the-badge&labelColor=17121f&color=7c3aed&logo=github&logoColor=a78bfa)](https://github.com/search?q=is%3Apr+author%3ACruxZhou+is%3Amerged&type=pullrequests)
-[![Open PRs](https://img.shields.io/github/issues-search?query=is%3Apr%20author%3ACruxZhou%20is%3Aopen&label=OPEN%20PRS&style=for-the-badge&labelColor=17121f&color=1f883d&logo=github&logoColor=a78bfa)](https://github.com/search?q=is%3Apr+author%3ACruxZhou+is%3Aopen&type=pullrequests)
-[![All PRs](https://img.shields.io/github/issues-search?query=is%3Apr%20author%3ACruxZhou&label=ALL%20PRS&style=for-the-badge&labelColor=17121f&color=475569&logo=github&logoColor=a78bfa)](https://github.com/search?q=is%3Apr+author%3ACruxZhou&type=pullrequests)
+- **SenseNova-Loop-9B** — Fixed-depth text inference support on CUDA. [PR #285 · Open](https://github.com/InferMatrixLab/vllm-rlt/pull/285)
 
-</div>
+</td>
+</tr>
+</tbody>
+</table>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:6d28d9,100:c026d3&height=100&section=footer" />
+## Pull Requests
+
+[Open the PR Dashboard](https://cruxzhou.github.io/CruxZhou/) to filter public pull requests by organization, repository, creation date, or status.
+
+<!-- PR stats start -->
+
+[![All PRs: 12](assets/pr-stats/all.svg)](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou&type=pullrequests)
+
+[![Merged PRs: 8](assets/pr-stats/merged.svg)](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Amerged&type=pullrequests)
+
+[![Open PRs: 3](assets/pr-stats/open.svg)](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Aopen&type=pullrequests)
+
+[![Closed PRs: 1](assets/pr-stats/closed.svg)](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Aclosed+is%3Aunmerged&type=pullrequests)
+
+<!-- PR stats end -->
