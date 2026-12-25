@@ -12,9 +12,7 @@ I am a second-year M.S. student at the University of Electronic Science and Tech
 
 #### [<img src="https://avatars.githubusercontent.com/u/147780389?v=4&amp;s=96" width="24" height="24" alt="" valign="middle"> SGLang](https://github.com/sgl-project)
 
----
-
-##### [sgl-project/sglang](https://github.com/sgl-project/sglang)
+##### [<img src="assets/contribution-divider.png" width="100%" height="1" alt=""><br>sgl-project/sglang](https://github.com/sgl-project/sglang)
 
 - **Speculative Decoding** — MiMo parallel MTP boundary KV cache repair after draft rejection.<br>
   MiMo 并行 MTP 投机解码拒绝后的边界 KV Cache 修复。<br>
@@ -36,9 +34,7 @@ I am a second-year M.S. student at the University of Electronic Science and Tech
 
 #### [<img src="https://avatars.githubusercontent.com/u/343309625?v=4&amp;s=96" width="24" height="24" alt="" valign="middle"> InferMatrixLab](https://github.com/InferMatrixLab)
 
----
-
-##### [InferMatrixLab/vllm-rlt](https://github.com/InferMatrixLab/vllm-rlt)
+##### [<img src="assets/contribution-divider.png" width="100%" height="1" alt=""><br>InferMatrixLab/vllm-rlt](https://github.com/InferMatrixLab/vllm-rlt)
 
 - **SenseNova-Loop-9B** — Fixed-depth text inference support on CUDA.<br>
   SenseNova-Loop-9B 固定深度 CUDA 文本推理适配。<br>
