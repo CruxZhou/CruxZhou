@@ -85,8 +85,10 @@ jobs:
           mkdir -p "$site"
           cp docs/{index.html,styles.css,dashboard.js,pr-data.json} "$site/"
           cp docs/node_modules/echarts/dist/echarts.min.js "$site/"
-          cp docs/node_modules/echarts/LICENSE "$site/echarts-LICENSE.txt"
-          cp docs/node_modules/echarts/NOTICE "$site/echarts-NOTICE.txt"
+          cp docs/node_modules/echarts/{LICENSE,NOTICE} "$site/"
+          cp -r docs/node_modules/echarts/licenses "$site/"
+          cp docs/node_modules/zrender/LICENSE "$site/licenses/LICENSE-zrender"
+          cp docs/node_modules/tslib/LICENSE.txt "$site/licenses/LICENSE-tslib"
 
       - uses: actions/upload-pages-artifact@v4
         with:
