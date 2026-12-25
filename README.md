@@ -43,7 +43,7 @@ My research focuses on AI infrastructure, reinforcement learning for communicati
 
 <!-- PR stats start -->
 
-<table><tbody><tr><td width="674"><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Amerged&amp;type=pullrequests"><img width="50%" src="assets/pr-stats/merged.svg" alt="Merged: 8" /></a><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Aopen&amp;type=pullrequests"><img width="50%" src="assets/pr-stats/open.svg" alt="Open: 3" /></a></td></tr></tbody></table>
+<table><tbody><tr><td width="674"><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Amerged&amp;type=pullrequests"><img width="50%" src="assets/pr-stats/merged.svg" alt="Merged: 8" /></a><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Aopen&amp;type=pullrequests"><img width="50%" src="assets/pr-stats/open.svg" alt="Open: 4" /></a></td></tr></tbody></table>
 
 <!-- PR stats end -->
 

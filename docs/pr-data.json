@@ -72,6 +72,12 @@
       "number": 6111,
       "created": "2026-12-25",
       "status": "merged"
+    },
+    {
+      "repository": "sgl-project/sglang-omni",
+      "number": 6122,
+      "created": "2026-12-25",
+      "status": "open"
     }
   ]
 }
