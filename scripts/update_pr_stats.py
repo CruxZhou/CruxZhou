@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+import math
 import os
 import re
 from collections import Counter
@@ -16,13 +17,14 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 API = "https://api.github.com"
 SEARCH = "https://github.com/search"
 STATS = {
+    "merged": ("Merged", "#8250df", "is:merged"),
+    "open": ("Open", "#1a7f37", "is:open"),
+    "closed": ("Closed", "#cf222e", "is:closed is:unmerged"),
     "all": ("All PRs", "#475569", ""),
-    "merged": ("Merged PRs", "#8250df", "is:merged"),
-    "open": ("Open PRs", "#1a7f37", "is:open"),
-    "closed": ("Closed PRs", "#cf222e", "is:closed is:unmerged"),
 }
 PR_LINK = re.compile(
-    r"\[PR #(?P<number>\d+) · (?:Open|Merged|Closed)\]"
+    r"\[!\[PR #(?P<number>\d+) · (?:Open|Merged|Closed)\]"
+    r"\((?:assets/pr-badges|https://img\.shields\.io/badge)/[^)]+\)\]"
     r"\(https://github\.com/(?P<repo>[\w.-]+/[\w.-]+)/pull/(?P=number)\)"
 )
 STATS_BLOCK = re.compile(
@@ -87,10 +89,13 @@ def fetch_pull_requests(token: str | None) -> list[dict]:
     raise RuntimeError("GitHub Search returned a different number of PRs than expected.")
 
 
-def update_readme(readme: str, records: list[dict], token: str | None) -> str:
+def update_readme(
+    readme: str, records: list[dict], token: str | None
+) -> tuple[str, dict[Path, str]]:
     statuses = {
         (pr["repository"].lower(), pr["number"]): pr["status"] for pr in records
     }
+    badges = {}
 
     def update_status(match: re.Match) -> str:
         repo, number = match["repo"], int(match["number"])
@@ -98,10 +103,11 @@ def update_readme(readme: str, records: list[dict], token: str | None) -> str:
         if key not in statuses:
             pr = api_get(f"/repos/{repo}/pulls/{number}", token)
             statuses[key] = pr_status(pr["state"], pr["merged_at"])
-        return (
-            f"[PR #{number} · {statuses[key].title()}]"
-            f"(https://github.com/{repo}/pull/{number})"
-        )
+        status = statuses[key]
+        label, color, _ = STATS[status]
+        badge = Path("assets/pr-badges") / f"{repo.lower()}-{number}.svg"
+        badges[badge] = render_badge(number, label, color)
+        return f"[![PR #{number} · {label}]({badge})](https://github.com/{repo}/pull/{number})"
 
     counts = Counter(pr["status"] for pr in records)
     counts["all"] = len(records)
@@ -110,29 +116,57 @@ def update_readme(readme: str, records: list[dict], token: str | None) -> str:
         query = " ".join(filter(None, (search_query(), qualifier)))
         params = urlencode({"q": query, "type": "pullrequests"})
         links.append(
-            f"[![{label}: {counts[key]}](assets/pr-stats/{key}.svg)]({SEARCH}?{params})"
+            f'<a href="{SEARCH}?{params.replace("&", "&amp;")}">'
+            f'<img width="25%" src="assets/pr-stats/{key}.svg" alt="{label}: {counts[key]}" /></a>'
         )
 
+    chart = '<table><tbody><tr><td width="674">' + "".join(links) + "</td></tr></tbody></table>"
     readme = PR_LINK.sub(update_status, readme)
     readme, blocks = STATS_BLOCK.subn(
-        lambda match: f"{match[1]}\n" + "\n\n".join(links) + f"\n{match[2]}",
+        lambda match: f"{match[1]}\n{chart}\n{match[2]}",
         readme,
     )
     if blocks != 1:
         raise RuntimeError("Expected one PR stats block in README.md.")
-    return readme
+    return readme, badges
+
+
+def render_badge(number: int, status: str, color: str) -> str:
+    number_width = 16 + 7 * len(str(number))
+    status_width = 14 + 6 * len(status)
+    width = number_width + status_width
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="22" viewBox="0 0 {width} 22" role="img" aria-label="PR #{number} · {status}">
+  <rect x=".5" y=".5" width="{width - 1}" height="21" rx="5" fill="#f6f8fa" stroke="#d8dee4"/>
+  <path d="M{number_width} 0H{width - 5}Q{width} 0 {width} 5V17Q{width} 22 {width - 5} 22H{number_width}Z" fill="{color}"/>
+  <g font-family="system-ui, sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+    <text x="{number_width / 2}" y="15" fill="#24292f">#{number}</text>
+    <text x="{number_width + status_width / 2}" y="15" fill="#fff">{status}</text>
+  </g>
+</svg>
+"""
 
 
 def render_bar(label: str, count: int, total: int, color: str) -> str:
-    fill = 350 * count / total if total else 0
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="680" height="56" viewBox="0 0 680 56" role="img" aria-label="{label}: {count}">
-  <rect x="0.5" y="0.5" width="679" height="55" rx="8" fill="#fff" stroke="#d8dee4"/>
-  <g font-family="system-ui, sans-serif" font-size="29" font-weight="600" fill="#1f2328">
-    <text x="20" y="38">{label}</text>
-    <text x="660" y="38" text-anchor="end">{count:,}</text>
+    step = max(1, math.ceil((total + 1) / 4))
+    height = 132 * count / (4 * step)
+    top = 176 - height
+    radius = min(6, height / 2)
+    bar = (
+        f'<path fill="{color}" d="M50 176V{top + radius:.2f}Q50 {top:.2f} '
+        f'{50 + radius:.2f} {top:.2f}H{120 - radius:.2f}Q120 {top:.2f} '
+        f'120 {top + radius:.2f}V176Z"/>'
+        if count else ""
+    )
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="170" height="232" viewBox="0 0 170 232" role="img" aria-label="{label}: {count}">
+  <rect width="170" height="232" fill="#fff"/>
+  <path d="M0 44H170M0 77H170M0 110H170M0 143H170" stroke="#eaeef2"/>
+  <path d="M0 176H170" stroke="#d8dee4"/>
+  {bar}
+  <rect x="25" y="193" width="120" height="33" rx="16.5" fill="{color}" fill-opacity=".08"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="85" y="{top - 10:.2f}" font-size="30" font-weight="650" fill="#1f2328">{count:,}</text>
+    <text x="85" y="218" font-size="24" font-weight="600" fill="{color}">{label}</text>
   </g>
-  <rect x="235" y="22" width="350" height="12" rx="6" fill="#eaeef2"/>
-  <rect x="235" y="22" width="{fill:.2f}" height="12" rx="6" fill="{color}"/>
 </svg>
 """
 
@@ -148,13 +182,15 @@ def main() -> None:
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     records = fetch_pull_requests(token)
     readme_path = REPO_ROOT / "README.md"
-    readme = update_readme(readme_path.read_text(encoding="utf-8"), records, token)
+    readme, badges = update_readme(readme_path.read_text(encoding="utf-8"), records, token)
     counts = Counter(pr["status"] for pr in records)
     counts["all"] = len(records)
 
     for key, (label, color, _) in STATS.items():
         path = REPO_ROOT / "assets" / "pr-stats" / f"{key}.svg"
         write_if_changed(path, render_bar(label, counts[key], len(records), color))
+    for path, content in badges.items():
+        write_if_changed(REPO_ROOT / path, content)
     write_if_changed(readme_path, readme)
     data = {"author": USERNAME, "pullRequests": records}
     write_if_changed(REPO_ROOT / "docs" / "pr-data.json", json.dumps(data, indent=2) + "\n")

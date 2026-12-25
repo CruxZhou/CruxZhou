@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="22" viewBox="0 0 75 22" role="img" aria-label="PR #285 · Open">
+  <rect x=".5" y=".5" width="74" height="21" rx="5" fill="#f6f8fa" stroke="#d8dee4"/>
+  <path d="M37 0H70Q75 0 75 5V17Q75 22 70 22H37Z" fill="#1a7f37"/>
+  <g font-family="system-ui, sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+    <text x="18.5" y="15" fill="#24292f">#285</text>
+    <text x="56.0" y="15" fill="#fff">Open</text>
+  </g>
+</svg>

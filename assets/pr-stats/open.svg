@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="56" viewBox="0 0 680 56" role="img" aria-label="Open PRs: 3">
-  <rect x="0.5" y="0.5" width="679" height="55" rx="8" fill="#fff" stroke="#d8dee4"/>
-  <g font-family="system-ui, sans-serif" font-size="29" font-weight="600" fill="#1f2328">
-    <text x="20" y="38">Open PRs</text>
-    <text x="660" y="38" text-anchor="end">3</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="232" viewBox="0 0 170 232" role="img" aria-label="Open: 3">
+  <rect width="170" height="232" fill="#fff"/>
+  <path d="M0 44H170M0 77H170M0 110H170M0 143H170" stroke="#eaeef2"/>
+  <path d="M0 176H170" stroke="#d8dee4"/>
+  <path fill="#1a7f37" d="M50 176V157.25Q50 151.25 56.00 151.25H114.00Q120 151.25 120 157.25V176Z"/>
+  <rect x="25" y="193" width="120" height="33" rx="16.5" fill="#1a7f37" fill-opacity=".08"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="85" y="141.25" font-size="30" font-weight="650" fill="#1f2328">3</text>
+    <text x="85" y="218" font-size="24" font-weight="600" fill="#1a7f37">Open</text>
   </g>
-  <rect x="235" y="22" width="350" height="12" rx="6" fill="#eaeef2"/>
-  <rect x="235" y="22" width="87.50" height="12" rx="6" fill="#1a7f37"/>
 </svg>

@@ -1,7 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="104" viewBox="0 0 680 104" role="img" aria-label="CruxZhou — Personal Page">
-  <rect x="0.5" y="0.5" width="679" height="103" rx="8" fill="#fff" stroke="#d8dee4"/>
-  <g font-family="system-ui, sans-serif" text-anchor="middle">
-    <text x="340" y="48" font-size="34" font-weight="700" fill="#1f2328">CRUXZHOU</text>
-    <text x="340" y="78" font-size="22" fill="#59636e">Personal Page</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="125" viewBox="0 0 680 125" role="img" aria-label="CruxZhou — Personal Page">
+  <defs>
+    <linearGradient id="accent" x2="100%" y2="0%">
+      <stop stop-color="#312e81"/>
+      <stop offset=".55" stop-color="#6d28d9"/>
+      <stop offset="1" stop-color="#a21caf"/>
+    </linearGradient>
+    <clipPath id="card">
+      <rect x=".5" y=".5" width="679" height="124" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="680" height="125" fill="#fff"/>
+    <path d="M400 125 526 0H680V125Z" fill="#f6f1ff"/>
+    <path d="M481 125 606 0H680V125Z" fill="#ede4fd"/>
+    <path d="M554 125 680 0V125Z" fill="#e4d5f9"/>
+    <path d="M0 0H680V7H0Z" fill="url(#accent)"/>
+  </g>
+  <rect x=".5" y=".5" width="679" height="124" rx="10" fill="none" stroke="#d8dee4"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="29" y="66" font-size="42" font-weight="750" fill="#312e81">CRUXZHOU</text>
+    <text x="31" y="99" font-size="22" fill="#59636e">Personal Page</text>
   </g>
 </svg>

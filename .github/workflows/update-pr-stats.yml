@@ -43,7 +43,7 @@ jobs:
       - name: Commit generated changes
         id: sync
         run: |
-          git add -- README.md assets/pr-stats docs/pr-data.json
+          git add -- README.md assets/pr-badges assets/pr-stats docs/pr-data.json
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
