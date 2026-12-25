@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="170" height="232" viewBox="0 0 170 232" role="img" aria-label="Merged: 8">
-  <rect width="170" height="232" fill="#fff"/>
-  <path d="M0 44H170M0 77H170M0 110H170M0 143H170" stroke="#eaeef2"/>
-  <path d="M0 176H170" stroke="#d8dee4"/>
-  <path fill="#8250df" d="M50 176V116.00Q50 110.00 56.00 110.00H114.00Q120 110.00 120 116.00V176Z"/>
-  <rect x="25" y="193" width="120" height="33" rx="16.5" fill="#8250df" fill-opacity=".08"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="232" viewBox="0 0 340 232" role="img" aria-label="Merged: 8">
+  <rect width="340" height="232" fill="#fff"/>
+  <path d="M0 44H340M0 77H340M0 110H340M0 143H340" stroke="#eaeef2"/>
+  <path d="M0 176H340" stroke="#d8dee4"/>
+  <path fill="#8250df" d="M122 176V94.00Q122 88.00 128.00 88.00H212.00Q218 88.00 218 94.00V176Z"/>
+  <rect x="110" y="193" width="120" height="33" rx="16.5" fill="#8250df" fill-opacity=".08"/>
   <g font-family="system-ui, sans-serif" text-anchor="middle">
-    <text x="85" y="100.00" font-size="30" font-weight="650" fill="#1f2328">8</text>
-    <text x="85" y="218" font-size="24" font-weight="600" fill="#8250df">Merged</text>
+    <text x="170" y="78.00" font-size="30" font-weight="650" fill="#1f2328">8</text>
+    <text x="170" y="218" font-size="24" font-weight="600" fill="#8250df">Merged</text>
   </g>
 </svg>

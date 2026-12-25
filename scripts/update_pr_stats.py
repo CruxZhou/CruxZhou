@@ -16,12 +16,12 @@ USERNAME = os.environ.get("PR_STATS_USER", "CruxZhou")
 REPO_ROOT = Path(__file__).resolve().parents[1]
 API = "https://api.github.com"
 SEARCH = "https://github.com/search"
-STATS = {
-    "merged": ("Merged", "#8250df", "is:merged"),
-    "open": ("Open", "#1a7f37", "is:open"),
-    "closed": ("Closed", "#cf222e", "is:closed is:unmerged"),
-    "all": ("All PRs", "#475569", ""),
+STATUS_STYLES = {
+    "merged": ("Merged", "#8250df"),
+    "open": ("Open", "#1a7f37"),
+    "closed": ("Closed", "#cf222e"),
 }
+CHART_STATUSES = ("merged", "open")
 PR_LINK = re.compile(
     r"\[!\[PR #(?P<number>\d+) · (?:Open|Merged|Closed)\]"
     r"\((?:assets/pr-badges|https://img\.shields\.io/badge)/[^)]+\)\]"
@@ -104,20 +104,20 @@ def update_readme(
             pr = api_get(f"/repos/{repo}/pulls/{number}", token)
             statuses[key] = pr_status(pr["state"], pr["merged_at"])
         status = statuses[key]
-        label, color, _ = STATS[status]
+        label, color = STATUS_STYLES[status]
         badge = Path("assets/pr-badges") / f"{repo.lower()}-{number}.svg"
         badges[badge] = render_badge(number, label, color)
         return f"[![PR #{number} · {label}]({badge})](https://github.com/{repo}/pull/{number})"
 
     counts = Counter(pr["status"] for pr in records)
-    counts["all"] = len(records)
     links = []
-    for key, (label, _, qualifier) in STATS.items():
-        query = " ".join(filter(None, (search_query(), qualifier)))
+    for key in CHART_STATUSES:
+        label, _ = STATUS_STYLES[key]
+        query = f"{search_query()} is:{key}"
         params = urlencode({"q": query, "type": "pullrequests"})
         links.append(
             f'<a href="{SEARCH}?{params.replace("&", "&amp;")}">'
-            f'<img width="25%" src="assets/pr-stats/{key}.svg" alt="{label}: {counts[key]}" /></a>'
+            f'<img width="50%" src="assets/pr-stats/{key}.svg" alt="{label}: {counts[key]}" /></a>'
         )
 
     chart = '<table><tbody><tr><td width="674">' + "".join(links) + "</td></tr></tbody></table>"
@@ -146,26 +146,26 @@ def render_badge(number: int, status: str, color: str) -> str:
 """
 
 
-def render_bar(label: str, count: int, total: int, color: str) -> str:
-    step = max(1, math.ceil((total + 1) / 4))
+def render_bar(label: str, count: int, peak: int, color: str) -> str:
+    step = max(1, math.ceil((peak + 1) / 4))
     height = 132 * count / (4 * step)
     top = 176 - height
     radius = min(6, height / 2)
     bar = (
-        f'<path fill="{color}" d="M50 176V{top + radius:.2f}Q50 {top:.2f} '
-        f'{50 + radius:.2f} {top:.2f}H{120 - radius:.2f}Q120 {top:.2f} '
-        f'120 {top + radius:.2f}V176Z"/>'
+        f'<path fill="{color}" d="M122 176V{top + radius:.2f}Q122 {top:.2f} '
+        f'{122 + radius:.2f} {top:.2f}H{218 - radius:.2f}Q218 {top:.2f} '
+        f'218 {top + radius:.2f}V176Z"/>'
         if count else ""
     )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="170" height="232" viewBox="0 0 170 232" role="img" aria-label="{label}: {count}">
-  <rect width="170" height="232" fill="#fff"/>
-  <path d="M0 44H170M0 77H170M0 110H170M0 143H170" stroke="#eaeef2"/>
-  <path d="M0 176H170" stroke="#d8dee4"/>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="340" height="232" viewBox="0 0 340 232" role="img" aria-label="{label}: {count}">
+  <rect width="340" height="232" fill="#fff"/>
+  <path d="M0 44H340M0 77H340M0 110H340M0 143H340" stroke="#eaeef2"/>
+  <path d="M0 176H340" stroke="#d8dee4"/>
   {bar}
-  <rect x="25" y="193" width="120" height="33" rx="16.5" fill="{color}" fill-opacity=".08"/>
+  <rect x="110" y="193" width="120" height="33" rx="16.5" fill="{color}" fill-opacity=".08"/>
   <g font-family="system-ui, sans-serif" text-anchor="middle">
-    <text x="85" y="{top - 10:.2f}" font-size="30" font-weight="650" fill="#1f2328">{count:,}</text>
-    <text x="85" y="218" font-size="24" font-weight="600" fill="{color}">{label}</text>
+    <text x="170" y="{top - 10:.2f}" font-size="30" font-weight="650" fill="#1f2328">{count:,}</text>
+    <text x="170" y="218" font-size="24" font-weight="600" fill="{color}">{label}</text>
   </g>
 </svg>
 """
@@ -184,11 +184,12 @@ def main() -> None:
     readme_path = REPO_ROOT / "README.md"
     readme, badges = update_readme(readme_path.read_text(encoding="utf-8"), records, token)
     counts = Counter(pr["status"] for pr in records)
-    counts["all"] = len(records)
+    peak = max(counts[key] for key in CHART_STATUSES)
 
-    for key, (label, color, _) in STATS.items():
+    for key in CHART_STATUSES:
+        label, color = STATUS_STYLES[key]
         path = REPO_ROOT / "assets" / "pr-stats" / f"{key}.svg"
-        write_if_changed(path, render_bar(label, counts[key], len(records), color))
+        write_if_changed(path, render_bar(label, counts[key], peak, color))
     for path, content in badges.items():
         write_if_changed(REPO_ROOT / path, content)
     write_if_changed(readme_path, readme)

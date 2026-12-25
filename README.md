@@ -40,7 +40,7 @@ I am a second-year M.S. student at the University of Electronic Science and Tech
 
 <!-- PR stats start -->
 
-<table><tbody><tr><td width="674"><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Amerged&amp;type=pullrequests"><img width="25%" src="assets/pr-stats/merged.svg" alt="Merged: 8" /></a><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Aopen&amp;type=pullrequests"><img width="25%" src="assets/pr-stats/open.svg" alt="Open: 3" /></a><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Aclosed+is%3Aunmerged&amp;type=pullrequests"><img width="25%" src="assets/pr-stats/closed.svg" alt="Closed: 1" /></a><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou&amp;type=pullrequests"><img width="25%" src="assets/pr-stats/all.svg" alt="All PRs: 12" /></a></td></tr></tbody></table>
+<table><tbody><tr><td width="674"><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Amerged&amp;type=pullrequests"><img width="50%" src="assets/pr-stats/merged.svg" alt="Merged: 8" /></a><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Aopen&amp;type=pullrequests"><img width="50%" src="assets/pr-stats/open.svg" alt="Open: 3" /></a></td></tr></tbody></table>
 
 <!-- PR stats end -->
 
