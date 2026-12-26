@@ -123,7 +123,7 @@ def update_readme(
     chart = '<table><tbody><tr><td width="674">' + "".join(links) + "</td></tr></tbody></table>"
     readme = PR_LINK.sub(update_status, readme)
     readme, blocks = STATS_BLOCK.subn(
-        lambda match: f"{match[1]}\n{chart}\n{match[2]}",
+        lambda match: f"{match[1]}\n<!--\n{chart}\n-->\n{match[2]}",
         readme,
     )
     if blocks != 1:
