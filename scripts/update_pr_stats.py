@@ -120,7 +120,13 @@ def update_readme(
             f'<img width="50%" src="assets/pr-stats/{key}.svg" alt="{label}: {counts[key]}" /></a>'
         )
 
-    chart = '<table><tbody><tr><td width="674">' + "".join(links) + "</td></tr></tbody></table>"
+    chart = (
+        "## Pull Requests\n\n"
+        + '<table><tbody><tr><td width="674">'
+        + "".join(links)
+        + "</td></tr></tbody></table>\n\n"
+        + "[Open the PR Dashboard →](https://cruxzhou.github.io/CruxZhou/)"
+    )
     readme = PR_LINK.sub(update_status, readme)
     readme, blocks = STATS_BLOCK.subn(
         lambda match: f"{match[1]}\n<!--\n{chart}\n-->\n{match[2]}",
