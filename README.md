@@ -21,7 +21,7 @@ My research focuses on AI infrastructure, reinforcement learning for communicati
 
 [`sgl-project/sglang-omni`](https://github.com/sgl-project/sglang-omni)
 
-**SGLive · System Audio** — Set and verify Windows volume and mute through Core Audio, with support for absolute levels and relative adjustments. [![PR #6122 · Open](assets/pr-badges/sgl-project/sglang-omni-6122.svg)](https://github.com/sgl-project/sglang-omni/pull/6122)
+**SGLive · System Audio** — Set and verify Windows volume and mute through Core Audio, with support for absolute levels and relative adjustments. [![PR #6122 · Merged](assets/pr-badges/sgl-project/sglang-omni-6122.svg)](https://github.com/sgl-project/sglang-omni/pull/6122)
 
 **SGLive · Desktop Automation** — Match and reuse existing Windows app windows by executable or display name, and verify taskbar targets before clicking.<br>
 [![PR #6040 · Merged](assets/pr-badges/sgl-project/sglang-omni-6040.svg)](https://github.com/sgl-project/sglang-omni/pull/6040) [![PR #6111 · Merged](assets/pr-badges/sgl-project/sglang-omni-6111.svg)](https://github.com/sgl-project/sglang-omni/pull/6111)
@@ -47,7 +47,7 @@ My research focuses on AI infrastructure, reinforcement learning for communicati
 <!--
 ## Pull Requests
 
-<table><tbody><tr><td width="674"><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Amerged&amp;type=pullrequests"><img width="50%" src="assets/pr-stats/merged.svg" alt="Merged: 8" /></a><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Aopen&amp;type=pullrequests"><img width="50%" src="assets/pr-stats/open.svg" alt="Open: 4" /></a></td></tr></tbody></table>
+<table><tbody><tr><td width="674"><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Amerged&amp;type=pullrequests"><img width="50%" src="assets/pr-stats/merged.svg" alt="Merged: 9" /></a><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Aopen&amp;type=pullrequests"><img width="50%" src="assets/pr-stats/open.svg" alt="Open: 3" /></a></td></tr></tbody></table>
 
 [Open the PR Dashboard →](https://cruxzhou.github.io/CruxZhou/)
 -->
