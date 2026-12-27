@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive particle greeting by Xingyu Zhou.">
+  <title>Xingyu Zhou · Personal Page</title>
+  <link rel="stylesheet" href="./wall.css">
+  <script defer src="./wall.js"></script>
+</head>
+<body>
+  <main>
+    <a class="back" href="https://github.com/CruxZhou">← GitHub profile</a>
+    <div class="wall" aria-label="Xingyu Zhou. Hello. 你好。">
+      <img class="fallback" src="./profile-header-still.png" alt="Xingyu Zhou — Hello, 你好">
+      <canvas class="particles" aria-hidden="true"></canvas>
+      <h1 class="name"><img src="./name.svg" alt="Xingyu Zhou"></h1>
+    </div>
+    <div class="controls" hidden>
+      <p>Move your pointer or touch the panel.</p>
+      <button type="button">Pause animation</button>
+    </div>
+  </main>
+</body>
+</html>

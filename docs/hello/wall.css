@@ -1,0 +1,100 @@
+:root {
+  color-scheme: dark;
+  background: #100f13;
+  color: #f7f5fa;
+  font: 15px/1.5 system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  padding: 20px 16px;
+}
+
+main { width: min(100%, 1060px); }
+
+.back {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #dfd9e8;
+  text-underline-offset: .22em;
+}
+
+.wall {
+  position: relative;
+  aspect-ratio: 1000 / 340;
+  overflow: hidden;
+  contain: paint;
+  isolation: isolate;
+  border-radius: 18px;
+  background: radial-gradient(ellipse at 50% 44%, #231f2a, #19171e 75%);
+  touch-action: pan-y;
+}
+
+.wall::after {
+  position: absolute;
+  inset: 0;
+  border: 1px solid #36323e;
+  border-radius: inherit;
+  content: "";
+  pointer-events: none;
+}
+
+.fallback, .particles {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.fallback { object-fit: fill; }
+.particles, .name { visibility: hidden; }
+.wall.ready .fallback { display: none; }
+.wall.ready :is(.particles, .name) { visibility: visible; }
+
+.name {
+  position: absolute;
+  top: 14.5%;
+  left: 20%;
+  width: 60%;
+  margin: 0;
+  pointer-events: none;
+}
+
+.name img { display: block; width: 100%; }
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 16px;
+  padding-top: 12px;
+  color: #b5adbf;
+}
+
+.controls p { margin: 0; }
+
+button {
+  padding: 7px 12px;
+  border: 1px solid #443d50;
+  border-radius: 6px;
+  background: #211d29;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+:focus-visible { outline: 2px solid #c9b6fb; outline-offset: 4px; }
+
+@media (max-width: 560px) {
+  .wall { aspect-ratio: 1000 / 450; border-radius: 12px; }
+  .name { top: 18%; }
+}

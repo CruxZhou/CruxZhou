@@ -1,7 +1,9 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-header-still.png" />
-  <img src="assets/profile-header.gif" alt="Xingyu Zhou — Personal Page" width="680" />
-</picture>
+<a href="https://cruxzhou.github.io/CruxZhou/hello/" aria-label="Open Xingyu Zhou's interactive particle greeting">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-header-still.png" />
+    <img src="assets/profile-header.gif" alt="Xingyu Zhou — Personal Page" width="680" />
+  </picture>
+</a>
 
 ## Hi, I'm Xingyu Zhou.
 

@@ -78,7 +78,7 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Build static Dashboard
+      - name: Build public pages
         run: |
           npm ci --prefix docs --ignore-scripts --no-audit --no-fund
           site="$RUNNER_TEMP/pr-dashboard"
@@ -89,6 +89,8 @@ jobs:
           cp -r docs/node_modules/echarts/licenses "$site/"
           cp docs/node_modules/zrender/LICENSE "$site/licenses/LICENSE-zrender"
           cp docs/node_modules/tslib/LICENSE.txt "$site/licenses/LICENSE-tslib"
+          cp -r docs/hello "$site/hello"
+          cp assets/profile-header-still.png "$site/hello/"
 
       - uses: actions/upload-pages-artifact@v4
         with:
