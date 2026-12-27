@@ -1,4 +1,7 @@
-<img src="assets/profile-header.svg" alt="CruxZhou — Personal Page" width="680" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-header-still.png" />
+  <img src="assets/profile-header.gif" alt="Xingyu Zhou — Personal Page" width="680" />
+</picture>
 
 ## Hi, I'm Xingyu Zhou.
 
