@@ -27,30 +27,31 @@ function randomSource() {
   };
 }
 
-async function greetingShapes() {
+async function loadMask(src) {
   const image = new Image();
-  image.src = "./greetings.svg";
+  image.src = src;
   await image.decode();
   const mask = document.createElement("canvas");
   mask.width = image.naturalWidth;
   mask.height = image.naturalHeight;
   const pixels = mask.getContext("2d");
   pixels.drawImage(image, 0, 0);
-  const half = mask.width / 2;
-  const rows = mask.height;
+  return pixels;
+}
 
-  return [0, half].map((left) => {
-    const data = pixels.getImageData(left, 0, half, rows).data;
-    const points = [];
-    for (let y = 4; y < rows; y += 4) {
-      for (let x = 4; x < half; x += 4) {
-        if (data[(y * half + x) * 4 + 3] > 135) {
-          points.push({ x: width / 2 - half / 2 + x, y: 233 - rows / 2 + y });
-        }
+function sampleMask(pixels, left, columns, offsetY, spacing) {
+  const rows = pixels.canvas.height;
+  const data = pixels.getImageData(left, 0, columns, rows).data;
+  const offsetX = (width - columns) / 2;
+  const points = [];
+  for (let y = spacing; y < rows; y += spacing) {
+    for (let x = spacing; x < columns; x += spacing) {
+      if (data[(y * columns + x) * 4 + 3] > 135) {
+        points.push({ x: offsetX + x, y: offsetY + y });
       }
     }
-    return points;
-  });
+  }
+  return points;
 }
 
 function pairParticles(start, end, random) {
@@ -83,13 +84,26 @@ function pairParticles(start, end, random) {
 async function startWall() {
   if (!context) return;
   const random = randomSource();
-  const [hello, nihao] = await greetingShapes();
+  const [nameMask, greetingMask] = await Promise.all([
+    loadMask("./name.svg"),
+    loadMask("./greetings.svg"),
+  ]);
+  const name = sampleMask(nameMask, 0, nameMask.canvas.width, 49, 4)
+    .map(({ x, y }) => ({ x, y, originX: x, originY: y, phase: .015 * x - .012 * y }));
+  const half = greetingMask.canvas.width / 2;
+  const greetingTop = 233 - greetingMask.canvas.height / 2;
+  const hello = sampleMask(greetingMask, 0, half, greetingTop, 4);
+  const nihao = sampleMask(greetingMask, half, half, greetingTop, 4);
   const greeting = pairParticles(hello, nihao, random);
-  const stars = Array.from({ length: 190 }, () => {
-    const x = 16 + random() * (width - 32);
-    const y = 14 + random() * (height - 28);
-    return { x, y, originX: x, originY: y, phase: random() * 2 * Math.PI, radius: .55 + random() };
-  });
+  const field = [];
+  for (let row = 0; row < 16; row++) {
+    for (let column = 0; column < 63; column++) {
+      const x = 8 + column * 16 + (row % 2) * 8;
+      const y = 5 + row * 22;
+      const center = Math.exp(-(((x - 500) / 290) ** 2 + ((y - 170) / 106) ** 2));
+      field.push({ x, y, originX: x, originY: y, phase: x * .012 + row * .46, opacity: .22 - .15 * center });
+    }
+  }
   let pointer = null;
   let paused = motion.matches;
   let frame = null;
@@ -101,9 +115,9 @@ async function startWall() {
       const dx = x - pointer.x;
       const dy = y - pointer.y;
       const distance = Math.hypot(dx, dy);
-      const reach = pointer.touch ? 115 : 91;
+      const reach = pointer.touch ? 66 : 50;
       if (distance < reach) {
-        const force = (1 - distance / reach) ** 1.6 * 66;
+        const force = (1 - distance / reach) ** 1.5 * 30;
         const angle = distance > .01 ? Math.atan2(dy, dx) : phase;
         x += Math.cos(angle) * force;
         y += Math.sin(angle) * force;
@@ -123,15 +137,22 @@ async function startWall() {
     const morph = ease((t - 1.55) / 1.17) - ease((t - 4.36) / 1.15);
     const scatter = Math.sin(morph * Math.PI);
     context.clearRect(0, 0, width, height);
-    context.fillStyle = "#d0c2f7";
+    context.fillStyle = "#a091ca";
 
-    for (const star of stars) {
-      const wave = star.phase + phase;
-      dot(star, star.originX + 2.7 * Math.sin(wave), star.originY + 2 * Math.cos(wave),
-        wave, .21 + .10 * Math.sin(wave), follow, star.radius);
+    for (const particle of field) {
+      const wave = particle.phase - phase;
+      const x = particle.originX + 3.5 * Math.cos(wave);
+      const y = particle.originY + 10 * Math.sin(wave) + 4 * Math.cos(particle.originX * .017 + phase);
+      dot(particle, x, y, wave, particle.opacity * (.81 + .19 * Math.cos(wave)), follow, 1.14);
     }
 
     context.fillStyle = "#ffffff";
+    for (const particle of name) {
+      const wave = particle.phase + phase;
+      dot(particle, particle.originX + .35 * Math.cos(wave), particle.originY + .55 * Math.sin(wave),
+        wave, .91 + .07 * Math.sin(wave), follow, 1.61);
+    }
+
     for (const particle of greeting) {
       const wave = particle.phase + phase;
       const { from, to, fade } = particle;
