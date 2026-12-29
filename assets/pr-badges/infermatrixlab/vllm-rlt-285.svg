@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="89" height="22" viewBox="0 0 89 22" role="img" aria-label="PR #285 · Open">
-  <rect x=".5" y=".5" width="88" height="21" rx="5" fill="#f6f8fa" stroke="#d8dee4"/>
-  <path d="M43 0H84Q89 0 89 5V17Q89 22 84 22H43Z" fill="#286447" fill-opacity=".11"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="22" viewBox="0 0 101 22" role="img" aria-label="PR #285 · Merged">
+  <rect x=".5" y=".5" width="100" height="21" rx="5" fill="#f6f8fa" stroke="#d8dee4"/>
+  <path d="M43 0H96Q101 0 101 5V17Q101 22 96 22H43Z" fill="#6846a3" fill-opacity=".11"/>
   <g font-family="system-ui, sans-serif" font-size="12" font-weight="600" text-anchor="middle">
     <text x="21.5" y="15" fill="#24292f">#285</text>
-    <text x="66.0" y="15" fill="#286447">Open</text>
+    <text x="72.0" y="15" fill="#6846a3">Merged</text>
   </g>
 </svg>

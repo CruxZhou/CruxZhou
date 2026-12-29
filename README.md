@@ -40,7 +40,7 @@ My research focuses on AI infrastructure, reinforcement learning for communicati
 
 [`InferMatrixLab/vllm-rlt`](https://github.com/InferMatrixLab/vllm-rlt)
 
-**SenseNova-Loop-9B** — Fixed-depth text inference support on CUDA. [![PR #285 · Open](assets/pr-badges/infermatrixlab/vllm-rlt-285.svg)](https://github.com/InferMatrixLab/vllm-rlt/pull/285)
+**SenseNova-Loop-9B** — Fixed-depth text inference support on CUDA. [![PR #285 · Merged](assets/pr-badges/infermatrixlab/vllm-rlt-285.svg)](https://github.com/InferMatrixLab/vllm-rlt/pull/285)
 
 </td>
 </tr>
@@ -52,7 +52,7 @@ My research focuses on AI infrastructure, reinforcement learning for communicati
 <!--
 ## Pull Requests
 
-<table><tbody><tr><td width="674"><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Amerged&amp;type=pullrequests"><img width="50%" src="assets/pr-stats/merged.svg" alt="Merged: 9" /></a><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Aopen&amp;type=pullrequests"><img width="50%" src="assets/pr-stats/open.svg" alt="Open: 4" /></a></td></tr></tbody></table>
+<table><tbody><tr><td width="674"><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Amerged&amp;type=pullrequests"><img width="50%" src="assets/pr-stats/merged.svg" alt="Merged: 10" /></a><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ACruxZhou+is%3Aopen&amp;type=pullrequests"><img width="50%" src="assets/pr-stats/open.svg" alt="Open: 3" /></a></td></tr></tbody></table>
 
 [Open the PR Dashboard →](https://cruxzhou.github.io/CruxZhou/)
 -->
