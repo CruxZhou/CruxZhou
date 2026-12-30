@@ -84,6 +84,18 @@
       "number": 6487,
       "created": "2026-12-27",
       "status": "open"
+    },
+    {
+      "repository": "vllm-project/vllm-omni",
+      "number": 13373,
+      "created": "2026-12-30",
+      "status": "open"
+    },
+    {
+      "repository": "vllm-project/vllm-omni",
+      "number": 13412,
+      "created": "2026-12-30",
+      "status": "open"
     }
   ]
 }
