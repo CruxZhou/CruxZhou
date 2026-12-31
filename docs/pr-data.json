@@ -86,6 +86,12 @@
       "status": "open"
     },
     {
+      "repository": "sgl-project/sglang-omni",
+      "number": 7230,
+      "created": "2026-12-31",
+      "status": "open"
+    },
+    {
       "repository": "vllm-project/vllm-omni",
       "number": 13373,
       "created": "2026-12-30",
