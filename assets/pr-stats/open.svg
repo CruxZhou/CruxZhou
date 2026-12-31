@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="152" viewBox="0 0 340 152" role="img" aria-label="Open: 7">
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="152" viewBox="0 0 340 152" role="img" aria-label="Open: 8">
   <rect width="340" height="152" fill="#fff"/>
   <path d="M0 32H340M0 70H340" stroke="#eaeef2"/>
   <path d="M0 108H340" stroke="#d8dee4"/>
-  <path fill="#286447" fill-opacity=".65" d="M144 108V67.67Q144 63.67 148.00 63.67H192.00Q196 63.67 196 67.67V108Z"/>
+  <path fill="#286447" fill-opacity=".65" d="M144 108V61.33Q144 57.33 148.00 57.33H192.00Q196 57.33 196 61.33V108Z"/>
   <g font-family="system-ui, sans-serif" text-anchor="middle">
-    <text x="170" y="55.67" font-size="24" font-weight="550" fill="#374151">7</text>
+    <text x="170" y="49.33" font-size="24" font-weight="550" fill="#374151">8</text>
     <text x="170" y="136" font-size="22" font-weight="500" fill="#4b5563">Open</text>
   </g>
 </svg>

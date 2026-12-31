@@ -20,6 +20,12 @@
       "status": "merged"
     },
     {
+      "repository": "InferMatrixLab/vllm-rlt",
+      "number": 328,
+      "created": "2026-12-31",
+      "status": "open"
+    },
+    {
       "repository": "sgl-project/sglang",
       "number": 55962,
       "created": "2026-12-07",
